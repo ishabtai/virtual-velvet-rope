@@ -2478,5 +2478,28 @@
       "change": 50.98,
       "arab": 15.38
     }
+  },
+  {
+    "date": "2026-12-09",
+    "seats": {
+      "likud": 23.09,
+      "yashar": 20.29,
+      "byachad": 12.05,
+      "joint-list": 9.18,
+      "democrats": 8.55,
+      "utj": 7.44,
+      "yisrael-beiteinu": 7.24,
+      "shas": 7.07,
+      "otzma": 7.06,
+      "raam": 6.2,
+      "religious-zionism": 5.76,
+      "amcha": 3.18,
+      "reservists": 2.89
+    },
+    "blocs": {
+      "netanyahu": 53.6,
+      "change": 51.02,
+      "arab": 15.38
+    }
   }
 ]
