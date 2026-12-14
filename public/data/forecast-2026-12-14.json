@@ -1,0 +1,463 @@
+{
+  "asOf": "2026-12-14",
+  "electionDate": "2026-10-27",
+  "daysToElection": 0,
+  "parties": [
+    {
+      "partyId": "likud",
+      "share": 0.18390476918668203,
+      "pollShare": 0.18480030846269785,
+      "socialAdjustment": 0,
+      "meanSeats": 23.193,
+      "medianSeats": 23,
+      "low80": 20,
+      "high80": 26,
+      "pAboveThreshold": 1,
+      "pLargest": 0.85365,
+      "trend14d": 0
+    },
+    {
+      "partyId": "yashar",
+      "share": 0.16111571256750887,
+      "pollShare": 0.17182318732419413,
+      "socialAdjustment": 0,
+      "meanSeats": 20.25755,
+      "medianSeats": 20,
+      "low80": 18,
+      "high80": 23,
+      "pAboveThreshold": 1,
+      "pLargest": 0.14635,
+      "trend14d": 0
+    },
+    {
+      "partyId": "byachad",
+      "share": 0.09766545855585432,
+      "pollShare": 0.10420286939032611,
+      "socialAdjustment": 0,
+      "meanSeats": 12.07685,
+      "medianSeats": 12,
+      "low80": 10,
+      "high80": 14,
+      "pAboveThreshold": 1,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "joint-list",
+      "share": 0.07461546251702124,
+      "pollShare": 0.07537228876444074,
+      "socialAdjustment": 0,
+      "meanSeats": 9.2397,
+      "medianSeats": 9,
+      "low80": 7,
+      "high80": 12,
+      "pAboveThreshold": 0.99785,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "democrats",
+      "share": 0.0686167623373516,
+      "pollShare": 0.0732450410182174,
+      "socialAdjustment": 0,
+      "meanSeats": 8.47925,
+      "medianSeats": 8,
+      "low80": 7,
+      "high80": 10,
+      "pAboveThreshold": 0.99995,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "utj",
+      "share": 0.060772763304476826,
+      "pollShare": 0.060416743334061496,
+      "socialAdjustment": 0,
+      "meanSeats": 7.4606,
+      "medianSeats": 7,
+      "low80": 6,
+      "high80": 9,
+      "pAboveThreshold": 0.999,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "yisrael-beiteinu",
+      "share": 0.058720640131708426,
+      "pollShare": 0.0626985280013414,
+      "socialAdjustment": 0,
+      "meanSeats": 7.19955,
+      "medianSeats": 7,
+      "low80": 6,
+      "high80": 9,
+      "pAboveThreshold": 0.99875,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "shas",
+      "share": 0.058055094643402846,
+      "pollShare": 0.05768749318361921,
+      "socialAdjustment": 0,
+      "meanSeats": 7.10555,
+      "medianSeats": 7,
+      "low80": 6,
+      "high80": 9,
+      "pAboveThreshold": 0.9985,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "otzma",
+      "share": 0.0594541511954976,
+      "pollShare": 0.05981933755182616,
+      "socialAdjustment": 0,
+      "meanSeats": 7.04855,
+      "medianSeats": 7,
+      "low80": 6,
+      "high80": 8,
+      "pAboveThreshold": 0.99905,
+      "pLargest": 0,
+      "trend14d": 1.3877787807814457e-17
+    },
+    {
+      "partyId": "raam",
+      "share": 0.05263453371755609,
+      "pollShare": 0.0532014912744109,
+      "socialAdjustment": 0,
+      "meanSeats": 6.2514,
+      "medianSeats": 6,
+      "low80": 5,
+      "high80": 8,
+      "pAboveThreshold": 0.9628,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "religious-zionism",
+      "share": 0.04878624937438968,
+      "pollShare": 0.04910597390040285,
+      "socialAdjustment": 0,
+      "meanSeats": 5.7256,
+      "medianSeats": 6,
+      "low80": 4,
+      "high80": 7,
+      "pAboveThreshold": 0.98095,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "amcha",
+      "share": 0.03548864711065201,
+      "pollShare": 0.03575170319821746,
+      "socialAdjustment": 0,
+      "meanSeats": 3.00155,
+      "medianSeats": 4,
+      "low80": 0,
+      "high80": 5,
+      "pAboveThreshold": 0.6746,
+      "pLargest": 0,
+      "trend14d": 0
+    },
+    {
+      "partyId": "reservists",
+      "share": 0.03531955121216125,
+      "pollShare": 0.03775947775817228,
+      "socialAdjustment": 0,
+      "meanSeats": 2.96085,
+      "medianSeats": 4,
+      "low80": 0,
+      "high80": 5,
+      "pAboveThreshold": 0.6669,
+      "pLargest": 0,
+      "trend14d": 0
+    }
+  ],
+  "blocs": [
+    {
+      "bloc": "netanyahu",
+      "meanSeats": 53.53485,
+      "low80": 48,
+      "high80": 59,
+      "pMajority": 0.0434
+    },
+    {
+      "bloc": "change",
+      "meanSeats": 50.97405,
+      "low80": 46,
+      "high80": 56,
+      "pMajority": 0.0113
+    },
+    {
+      "bloc": "arab",
+      "meanSeats": 15.4911,
+      "low80": 12,
+      "high80": 19,
+      "pMajority": 0
+    }
+  ],
+  "coalitions": [
+    {
+      "id": "change-plus-arab-support",
+      "label": "ממשלת שינוי בתמיכת המפלגות הערביות",
+      "members": [
+        "yashar",
+        "byachad",
+        "democrats",
+        "yisrael-beiteinu",
+        "reservists",
+        "joint-list",
+        "raam"
+      ],
+      "probability": 0.9307,
+      "meanSeats": 66.46515,
+      "plausibility": 0.45,
+      "reasoning": "תמיכה מבחוץ או שותפות מלאה של חד\"ש–תע\"ל ורע\"מ. תקדים ממשלת בנט–לפיד (2021) מוכיח שזה אפשרי עם רע\"מ, אך ליברמן וחלק מישר הביעו הסתייגות, וחד\"ש–תע\"ל עצמה סירבה היסטורית להיכנס לקואליציה. הסתברות פוליטית בינונית — ולכן היא מוצגת בנפרד ולא מוזגת לתרחיש הגוש."
+    },
+    {
+      "id": "unity-without-netanyahu",
+      "label": "ממשלת אחדות — ליכוד ללא נתניהו",
+      "members": [
+        "likud",
+        "yashar",
+        "byachad",
+        "yisrael-beiteinu"
+      ],
+      "probability": 0.75815,
+      "meanSeats": 62.72695,
+      "plausibility": 0.25,
+      "reasoning": "תרחיש שנפתח רק אם הליכוד מחליף מנהיגות אחרי הבחירות. איזנקוט וליברמן לא פסלו ישיבה עם הליכוד — הם פסלו ישיבה עם נתניהו. אריתמטית זו אחת הקואליציות הקלות ביותר להרכבה; פוליטית היא דורשת אירוע שטרם קרה."
+    },
+    {
+      "id": "netanyahu-bloc",
+      "label": "ממשלת נתניהו — הגוש הנוכחי",
+      "members": [
+        "likud",
+        "shas",
+        "utj",
+        "otzma",
+        "religious-zionism",
+        "amcha"
+      ],
+      "probability": 0.0434,
+      "meanSeats": 53.53485,
+      "plausibility": 0.95,
+      "reasoning": "הקואליציה היוצאת בתוספת 'עמך ישראל' של וינטר. כל המפלגות בגוש הצהירו על תמיכה בנתניהו לראשות הממשלה, ולכן אם האריתמטיקה מסתדרת — הממשלה קמה. הסיכון העיקרי אינו פוליטי אלא חשבוני: הציונות הדתית–זהות ועמך ישראל מרחפות סביב אחוז החסימה, וכישלון של אחת מהן מוחק ארבעה מנדטים מהגוש."
+    },
+    {
+      "id": "change-bloc",
+      "label": "ממשלת שינוי — ללא המפלגות הערביות",
+      "members": [
+        "yashar",
+        "byachad",
+        "democrats",
+        "yisrael-beiteinu",
+        "reservists"
+      ],
+      "probability": 0.0113,
+      "meanSeats": 50.97405,
+      "plausibility": 0.9,
+      "reasoning": "ישר, ביחד, הדמוקרטים, ישראל ביתנו והמילואימניקים. זו הקואליציה שאיזנקוט מכוון אליה במפורש. החיכוך הפנימי — ליברמן מול גולן בנושאי דת ומדינה — משמעותי אך פחות מהמשותף: הסכמה על החלפת נתניהו. תלויה קריטית בשאלה אם הנדל–זליכה חוצים את אחוז החסימה."
+    },
+    {
+      "id": "grand-coalition",
+      "label": "ממשלת אחדות רחבה — ליכוד וישר",
+      "members": [
+        "likud",
+        "yashar"
+      ],
+      "probability": 0,
+      "meanSeats": 43.45055,
+      "plausibility": 0.12,
+      "reasoning": "שתי המפלגות הגדולות בלבד. חוסמת מבוי סתום אך דורשת מאיזנקוט לחזור בו מהתחייבותו המרכזית. מוצגת כי האריתמטיקה שלה כמעט תמיד עובדת — וזו בדיוק הסיבה לא להסיק ממנה מסקנות."
+    }
+  ],
+  "pmProbability": [
+    {
+      "partyId": "yashar",
+      "leader": "גדי איזנקוט",
+      "probability": 0.4249849999999109
+    },
+    {
+      "partyId": "likud",
+      "leader": "בנימין נתניהו",
+      "probability": 0.0434
+    }
+  ],
+  "pDeadlock": 0.5315699999999378,
+  "pollsUsed": 9,
+  "effectivePollCount": 19.86810333262211,
+  "rawShareSum": 1.025884443161928,
+  "houseEffects": {
+    "קמיל פוקס": {
+      "likud": -0.004811975993159155,
+      "yashar": -0.0035447600653531553,
+      "byachad": 0.001596665439560765,
+      "democrats": 0.0008722918589205433,
+      "yisrael-beiteinu": 0.00024613314272765125,
+      "shas": -0.0015578121722451905,
+      "utj": 0.0006290721074651033,
+      "otzma": -0.0019578955890985203,
+      "religious-zionism": 0.0034336187563352425,
+      "amcha": 0.0037505787771293007,
+      "reservists": -0.0026518660471744272,
+      "joint-list": 0.004137431136114275,
+      "raam": 0.004634327120651792
+    },
+    "דיירקט פולס": {
+      "likud": 0.02406774916501348,
+      "yashar": -0.004882286799413896,
+      "byachad": -0.012932504455188528,
+      "democrats": -0.002836125513600734,
+      "yisrael-beiteinu": -0.006710199333537002,
+      "shas": 0.0018535956456246442,
+      "utj": 0.0012813064394173507,
+      "otzma": 0.004804317397864565,
+      "religious-zionism": -0.0021140300995115707,
+      "amcha": -0.0016307859850098166,
+      "reservists": 0.0028440428130752046,
+      "joint-list": -0.0041921302008574145,
+      "raam": -0.0011991558136318504
+    },
+    "כאן מחקרים": {
+      "likud": -0.0016322433348435403,
+      "yashar": 0.0051845924571778815,
+      "byachad": 0.0024617738090450354,
+      "democrats": -0.002890053505973213,
+      "yisrael-beiteinu": 0.002909255675975238,
+      "shas": 0.0004396813645312144,
+      "utj": -0.0032768774638382296,
+      "otzma": -0.00030074476861957915,
+      "religious-zionism": -0.0008664151587176414,
+      "amcha": -0.003337813905168577,
+      "reservists": -0.00994141552289817,
+      "joint-list": -0.0003856294704204315,
+      "raam": -0.0012163031638134027
+    },
+    "מדגם": {
+      "likud": -0.010984377045969234,
+      "yashar": 0.008824369206474267,
+      "byachad": 0.007111498020260662,
+      "democrats": 0.0020804724249672652,
+      "yisrael-beiteinu": 0.004089444032325897,
+      "shas": 0.0012032340485809445,
+      "utj": -0.0008751932539518019,
+      "otzma": -0.00027006257247766776,
+      "religious-zionism": -0.004421854975939989,
+      "amcha": -0.0043541509619682214,
+      "reservists": 0.0070992909446271225,
+      "joint-list": -0.004184405165352668,
+      "raam": -0.007393505332397013
+    },
+    "לאזר": {
+      "likud": 0.0011553395177643297,
+      "yashar": 0.002862851288135888,
+      "byachad": 0.0014142292634806816,
+      "democrats": -0.0007588634784716495,
+      "yisrael-beiteinu": -0.001050389479620363,
+      "shas": -0.001464981269930024,
+      "utj": -0.00014406469871686882,
+      "otzma": -0.0003424634398035857,
+      "religious-zionism": -0.0005757026166133536,
+      "amcha": -0.002196840416694821,
+      "reservists": 0.0028440428130752046,
+      "joint-list": -0.004891248106703659,
+      "raam": 0.003159716153622999
+    }
+  },
+  "config": {
+    "recencyHalfLifeDays": 14,
+    "referenceSampleSize": 1000,
+    "modeWeights": {
+      "phone": 1,
+      "mixed": 0.95,
+      "online-panel": 0.8,
+      "ivr": 0.6,
+      "unknown": 0.7
+    },
+    "partialPollPenalty": 0.75,
+    "threshold": 0.0325,
+    "totalSeats": 120,
+    "majority": 61,
+    "socialMaxAdjustmentPp": 0.6,
+    "socialHalfLifeDays": 7,
+    "simulations": 20000,
+    "nationalErrorSd": 0.006,
+    "blocErrorSd": 0.028,
+    "partyErrorSd": 0.011,
+    "electionDate": "2026-10-27",
+    "timeUncertaintyPer30Days": 0.3
+  },
+  "socialEnabled": false,
+  "socialProvenance": "placeholder",
+  "centralShares": {
+    "likud": 0.18390476918668203,
+    "yashar": 0.16111571256750887,
+    "byachad": 0.09766545855585432,
+    "democrats": 0.0686167623373516,
+    "yisrael-beiteinu": 0.058720640131708426,
+    "shas": 0.058055094643402846,
+    "utj": 0.060772763304476826,
+    "otzma": 0.0594541511954976,
+    "religious-zionism": 0.04878624937438968,
+    "amcha": 0.03548864711065201,
+    "reservists": 0.03531955121216125,
+    "joint-list": 0.07461546251702124,
+    "raam": 0.05263453371755609,
+    "other": 0.004850204145737232
+  },
+  "calibration": {
+    "groups": [
+      {
+        "group": "netanyahu",
+        "rawMeanSeats": 2.6153592053971892,
+        "appliedSeats": 1.4909340096953803,
+        "sdSeats": 3.492849839314596,
+        "observations": 5,
+        "evidenceWeight": 1.8605805515058074
+      },
+      {
+        "group": "change",
+        "rawMeanSeats": -4.259007555849135,
+        "appliedSeats": -1.847268516017517,
+        "sdSeats": 2.1213203435596424,
+        "observations": 2,
+        "evidenceWeight": 1.0944940787421156
+      },
+      {
+        "group": "arab",
+        "rawMeanSeats": 2,
+        "appliedSeats": 0.3563345063221369,
+        "sdSeats": 2,
+        "observations": 1,
+        "evidenceWeight": 0.37797631496846196
+      },
+      {
+        "group": "haredi",
+        "rawMeanSeats": 0.75,
+        "appliedSeats": 0.1875,
+        "sdSeats": 0.75,
+        "observations": 1,
+        "evidenceWeight": 1
+      }
+    ],
+    "partyAdjustments": {
+      "likud": 0.004784257115137755,
+      "yashar": -0.00573150568940052,
+      "byachad": -0.0035210675308198765,
+      "democrats": -0.0025090881845023427,
+      "yisrael-beiteinu": -0.0021643335970532055,
+      "shas": 0.002160600730558159,
+      "utj": 0.0022329529244857526,
+      "otzma": 0.0014710219970094582,
+      "religious-zionism": 0.0011870116198738198,
+      "amcha": 0.0008329910170172,
+      "reservists": -0.001349101874094231,
+      "joint-list": 0.0015476307636884024,
+      "raam": 0.0010586307080996294
+    },
+    "impliedBlocErrorSd": 0.027797263304545326,
+    "totalSeatsMoved": 3.8387678012658037
+  },
+  "calibrationEnabled": true
+}

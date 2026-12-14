@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:01:55.555Z",
+  "updatedAt": "2026-12-14T20:47:28.640Z",
   "polls": [
     {
       "id": "c13-2026-11-04-58370y",
@@ -24,6 +24,28 @@
       "source": "https://13tv.co.il/item/news/politics/politics/uh5r2-905439957/?pid=62&amp;refc=902992371",
       "partial": true,
       "notes": "נקלט אוטומטית מטקסט הכתבה (10 מפלגות, 108 מנדטים). לא עבר אימות אנושי — ראו עמוד המתודולוגיה."
+    },
+    {
+      "id": "i24-2026-11-02-an0hfj",
+      "date": "2026-11-02",
+      "pollster": "דיירקט פולס",
+      "outlet": "i24NEWS",
+      "sampleSize": 559,
+      "mode": "online-panel",
+      "seats": {
+        "likud": 28,
+        "yashar": 20,
+        "byachad": 12,
+        "joint-list": 11,
+        "democrats": 8,
+        "raam": 7,
+        "otzma": 6,
+        "amcha": 4
+      },
+      "provenance": "published-partial",
+      "source": "https://www.i24news.tv/he/news/israel-elections-2026/polls/artc-c7355999",
+      "partial": true,
+      "notes": "נקלט אוטומטית מטקסט הכתבה (8 מפלגות, 96 מנדטים). לא עבר אימות אנושי — ראו עמוד המתודולוגיה."
     },
     {
       "id": "kikar-2026-11-02-tpe1w0",
