@@ -1,5 +1,31 @@
 [
   {
+    "id": "i24-2026-12-16-1uz086t",
+    "date": "2026-12-16",
+    "pollster": "דיירקט פולס",
+    "outlet": "i24NEWS",
+    "sampleSize": null,
+    "mode": "online-panel",
+    "seats": {
+      "yashar": 15,
+      "amcha": 4,
+      "joint-list": 9,
+      "likud": 26,
+      "byachad": 12,
+      "otzma": 8,
+      "shas": 8,
+      "democrats": 8,
+      "utj": 7,
+      "religious-zionism": 6,
+      "yisrael-beiteinu": 6,
+      "raam": 5
+    },
+    "provenance": "published-partial",
+    "source": "https://www.i24news.tv/he/news/israel-elections-2026/polls/artc-07d162ea",
+    "partial": true,
+    "notes": "נקלט אוטומטית מטקסט הכתבה (12 מפלגות, 114 מנדטים). לא עבר אימות אנושי — ראו עמוד המתודולוגיה."
+  },
+  {
     "id": "c13-2026-11-04-58370y",
     "date": "2026-11-04",
     "pollster": "קמיל פוקס",
@@ -385,13 +411,12 @@
       "yisrael-beiteinu": 7,
       "joint-list": 7,
       "raam": 5,
-      "amcha": 4,
-      "religious-zionism": 5
+      "amcha": 4
     },
     "provenance": "published-partial",
     "source": "https://www.i24news.tv/he/news/israel-elections-2026/polls/artc-fa0f56f4",
     "partial": true,
-    "notes": "נקלט אוטומטית מטקסט הכתבה (11 מפלגות, 108 מנדטים). לא עבר אימות אנושי — ראו עמוד המתודולוגיה."
+    "notes": "נקלט אוטומטית מטקסט הכתבה (10 מפלגות, 103 מנדטים). לא עבר אימות אנושי — ראו עמוד המתודולוגיה."
   },
   {
     "id": "kan-2026-10-05-1fnj0bl",
