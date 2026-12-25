@@ -613,7 +613,6 @@
     "sampleSize": 519,
     "mode": "online-panel",
     "seats": {
-      "joint-list": 20,
       "likud": 27,
       "yashar": 22,
       "byachad": 10,
@@ -625,7 +624,7 @@
     "provenance": "published-partial",
     "source": "https://www.i24news.tv/he/news/israel-elections-2026/polls/artc-5b0e5baa",
     "partial": true,
-    "notes": "נקלט אוטומטית מטקסט הכתבה (8 מפלגות, 107 מנדטים). לא עבר אימות אנושי — ראו עמוד המתודולוגיה."
+    "notes": "נקלט אוטומטית מטקסט הכתבה (7 מפלגות, 87 מנדטים). לא עבר אימות אנושי — ראו עמוד המתודולוגיה."
   },
   {
     "id": "n12-2026-09-16-gzng4s",
